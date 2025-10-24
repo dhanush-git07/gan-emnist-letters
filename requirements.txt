@@ -1,0 +1,10 @@
+﻿tensorflow>=2.11
+tensorflow-datasets
+numpy
+matplotlib
+pillow
+jupyterlab
+streamlit
+streamlit-drawable-canvas
+imageio
+scikit-learn
